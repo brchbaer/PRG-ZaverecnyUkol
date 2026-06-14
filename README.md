@@ -50,3 +50,45 @@ WEATHER > exit
 ## Poznamka k API
 
 Aplikace pouziva Open-Meteo, ktere nevyzaduje API klic.
+
+## AI Assistance
+
+Pri vyvoji projektu byla vyuzita umela inteligence pro:
+
+- vysvetleni prace s Open-Meteo API
+- navrh struktury programu
+- kontrolu a opravu chyb v kodu
+- generovani dokumentace README
+- vysvetleni prace s JSON a HttpClient
+
+## Pouzite prompty
+
+### 1. Vysvetleni API
+Vysvetli mi, jak funguje Open-Meteo API v C#. Ukaz mi priklad pouziti HttpClientu a vysvetli jednotlive casti kodu.
+
+### 2. Prace s JSON
+Jak v C# prevedu JSON odpoved z API do trid a recordu pomoci System.Text.Json?
+
+### 3. Asynchronni programovani
+Vysvetli mi pouziti async a await v C# na prikladu nacitani dat z internetoveho API.
+
+### 4. Osetreni chyb
+Jak spravne pouzit try-catch pri komunikaci s API a pri ukladani dat do souboru?
+
+### 5. Kontrola kodu
+Projdi muj kod a upozorni me na chyby, spatne praktiky nebo mista vhodna k vylepseni.
+
+### 6. Navrh funkcionality
+Navrhni funkce, ktere by mohly rozsirit konzolovou aplikaci pro pocasi.
+
+### 7. Vytvoreni README
+Napis README.md pro konzolovou aplikaci v C#. README ma obsahovat popis projektu, technologie, navod ke spusteni a ukazku pouziti.
+
+### 8. Refaktoring kodu
+Jak mohu zjednodusit a zprehlednit muj kod bez zmeny funkcionality?
+
+### 9. Dokumentace kodu
+Vygeneruj XML komentare a dokumentaci pro moje tridy a metody.
+
+### 10. Debugovani
+Najdi mozne chyby v mem programu a navrhni zpusoby jejich opravy.
